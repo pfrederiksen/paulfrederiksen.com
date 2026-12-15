@@ -4,6 +4,9 @@ import sitemap from "@astrojs/sitemap";
 
 export default defineConfig({
   site: "https://paulfrederiksen.com",
+  // Keep HTML-aware whitespace compression (Astro 7 defaults to JSX rules, which drop
+  // line breaks between inline elements and ran words together).
+  compressHTML: true,
   output: "static",
   integrations: [sitemap()],
   vite: {
