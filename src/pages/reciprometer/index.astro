@@ -3,7 +3,7 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
 
 const title = "ReciproMeter — Film Reciprocity and Light Meter";
 const description =
-  "ReciproMeter is a free, privacy-first iPhone light meter for film photographers, with film-specific reciprocity correction, exposure lock, and a bulb timer.";
+  "ReciproMeter is a free iPhone light meter for film photographers that keeps your notes and settings on-device, with film-specific reciprocity correction, exposure lock, and a bulb timer.";
 const appStoreUrl = "https://apps.apple.com/us/app/reciprometer/id6762144582";
 ---
 
@@ -31,9 +31,9 @@ const appStoreUrl = "https://apps.apple.com/us/app/reciprometer/id6762144582";
               measured cleanly.
             </h1>
             <p class="mt-8 max-w-2xl text-base sm:text-lg font-light leading-relaxed text-stone-600 dark:text-stone-400">
-              ReciproMeter is a privacy-first iPhone app for film photographers. Meter
-              scenes with your camera, lock the reading, apply reciprocity correction,
-              and keep long-exposure timing close at hand.
+              ReciproMeter is an iPhone app for film photographers that keeps your notes
+              and settings on-device. Meter scenes with your camera, lock the reading,
+              apply reciprocity correction, and keep long-exposure timing close at hand.
             </p>
 
             <div class="mt-10 flex flex-wrap gap-3">
@@ -72,7 +72,7 @@ const appStoreUrl = "https://apps.apple.com/us/app/reciprometer/id6762144582";
               />
               <div>
                 <p class="text-xs font-medium tracking-[0.18em] uppercase text-stone-500 dark:text-stone-400">
-                  Privacy-first metering
+                  On-device notes and settings
                 </p>
                 <p class="mt-2 text-2xl font-light text-stone-900 dark:text-stone-100">
                   No photos captured or saved
@@ -235,12 +235,16 @@ const appStoreUrl = "https://apps.apple.com/us/app/reciprometer/id6762144582";
             Privacy
           </p>
           <h2 class="mt-3 text-3xl font-light text-stone-900 dark:text-stone-100">
-            Camera metadata only
+            No photos captured or uploaded
           </h2>
           <p class="mt-5 max-w-2xl text-sm sm:text-base leading-relaxed text-stone-600 dark:text-stone-400">
             ReciproMeter asks for camera access so it can read live exposure metadata such
             as ISO, shutter speed, and aperture. It does not capture or upload your photos,
-            and it does not require an account.
+            does not require an account, and keeps your notes and settings on your device.
+            A banner ad is docked above the tab bar on the Meter, Films, Notes, and Settings
+            screens, including while the live view is open. It stays hidden during focused
+            tasks such as metering sheets, calibration, the bulb timer, and note editing.
+            Remove Ads Forever is an optional one-time purchase in Settings.
           </p>
           <div class="mt-8 flex flex-wrap gap-4">
             <a
@@ -266,8 +270,9 @@ const appStoreUrl = "https://apps.apple.com/us/app/reciprometer/id6762144582";
             Free on the App Store
           </h2>
           <p class="mt-5 text-sm sm:text-base leading-relaxed text-stone-700 dark:text-stone-300">
-            ReciproMeter is available for iPhone on iOS 18 or later. It is free to download,
-            requires no account and includes an ad at launch.
+            ReciproMeter is available for iPhone on iOS 18 or later. It is free to download
+            and requires no account. A banner ad is shown above the tab bar, and an optional
+            one-time Remove Ads Forever purchase removes advertising.
           </p>
           <a
             href={appStoreUrl}
