@@ -8,7 +8,7 @@
     "preview": "NODE_OPTIONS=--disable-warning=DEP0205 astro preview"
   },
   "dependencies": {
-    "@astrojs/sitemap": "^3.7.6",
+    "@astrojs/sitemap": "^3.7.8",
     "@tailwindcss/vite": "^4.3.5",
     "astro": "^7.4.13",
     "exif-reader": "^2.0.3",
