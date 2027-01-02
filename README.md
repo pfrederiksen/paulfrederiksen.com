@@ -2,7 +2,7 @@
 
 # paulfrederiksen.com
 
-Source for the film photography portfolio at [paulfrederiksen.com](https://paulfrederiksen.com), built with [Astro](https://astro.build) and Tailwind CSS and deployed to GitHub Pages.
+Source for the film photography portfolio at [paulfrederiksen.com](https://paulfrederiksen.com), built with [Astro](https://astro.build) and Tailwind CSS and deployed to Cloudflare Pages.
 
 ## Develop
 
@@ -19,7 +19,7 @@ npm run preview  # serve the production build
 
 - `src/` – pages, layouts and components
 - `public/` – static assets served as-is
-- `.github/workflows/deploy.yml` – builds and publishes the site on every push to `main`
+- `.github/workflows/deploy.yml` – builds the site on every push to `main`; production hosting is Cloudflare Pages
 
 ## License
 
